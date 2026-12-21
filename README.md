@@ -1,6 +1,7 @@
 # Tom's Data Onion
 
 - Complete solution by me is in [main.ipynb](main.ipynb)
+- Whole thing was solved over like two days and in a notebook (never doing that again btw) so there are no intermediate commits
 - Puzzle from [Tom's Data Onion](https://www.tomdalling.com/toms-data-onion/) by Tom Dalling
 
 ### Layers
